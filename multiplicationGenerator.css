@@ -1,0 +1,93 @@
+body {
+    background-image: url("image.jpg"); 
+    background-size: cover;
+    font-family: "lucida console";
+    font-weight: bold;
+    text-align: center;
+    height: 10vh;
+}
+
+.box {
+    background: rgb(148, 147, 147);
+    max-width: 37.5%;
+    margin: auto;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.num1El, .num2El, .operator {
+    font-size: 50px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 210px;
+    height: 75px;
+    font-size: 30px;
+    text-align: center;
+    border-radius: 10px;
+    border-color: #3F6FD1;
+    border-width: 5px;
+    border-style: solid;
+}
+
+button {
+    width: 75px;
+    height: 75px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 30px;
+    background-color: cornflowerblue;
+    border-color: #3F6FD1;
+    border-width: 5px;
+    border-style: solid;
+    color: #3F6FD1;
+    transition: transform 0.25s ease;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.2);
+    border-color: cornflowerblue;
+    background-color: #3F6FD1;
+    color: cornflowerblue;
+}
+
+button[id="ENTER"] {
+    background-color: lightgreen;
+    border-color: green;
+    color: green;
+    width: 210px;
+    margin-top: 10px;
+}
+
+button[id="ENTER"]:hover {
+    background-color: green;
+    border-color: lightgreen;
+    color: lightgreen;
+}
+
+button[id="DELETE"] {
+    background-color: lightcoral;
+    border-color: red;
+    color: red;
+    width: 210px;
+    margin-top: 10px;
+}
+
+button[id="DELETE"]:hover {
+    background-color: red;
+    border-color: lightcoral;
+    color: lightcoral;
+}
